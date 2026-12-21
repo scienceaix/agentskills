@@ -351,6 +351,8 @@
 
 - [DABstep: Data Agent Benchmark](https://huggingface.co/blog/dabstep) — By Adyen and Hugging Face, 450+ real-world data analysis tasks. Best reasoning agents achieve only **16% accuracy**. *(2025)*
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - Scripted tutoring-agent benchmark with code-based checks for confirmation, restricted actions and source quoting; includes a no-network mock runner, without claims of improved learning outcomes.
 ### Tool Use & Function Calling Benchmarks
 
 - [Berkeley Function Calling Leaderboard (BFCL) V4](https://gorilla.cs.berkeley.edu/leaderboard.html) — The de facto standard for evaluating LLM function-calling. Serial/parallel calls, multi-turn scenarios, hallucination detection, AST-based evaluation. ([Paper — ICML 2025](https://openreview.net/forum?id=2GmDdhBdDk))
